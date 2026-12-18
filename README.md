@@ -1,4 +1,6 @@
-# 🛍️ CartNest – Full Stack E-Commerce Website
+# 🛍️ CartNest – Full Stack E-Commerce Website - 
+
+🌐 **Live Demo:** http://localhost:5173/
 
 ## 📌 Project Overview
 
