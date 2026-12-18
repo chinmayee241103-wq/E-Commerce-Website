@@ -69,9 +69,7 @@ The project is developed using React.js for the frontend, Node.js and Express.js
 - Visual Studio Code
 - MongoDB
 - Postman
-- Git
-- GitHub
-
+- 
 
 ## 🎯 Learning Outcomes
 
