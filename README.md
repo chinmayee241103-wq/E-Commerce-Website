@@ -1,7 +1,5 @@
 # 🛍️ CartNest – Full Stack E-Commerce Website - 
 
-🌐 **Live Demo:** http://localhost:5173/
-
 ## 📌 Project Overview
 
 CartNest is a full-stack E-commerce web application developed to provide users with a simple, convenient, and user-friendly online shopping experience.
